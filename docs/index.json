@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "title": {
+    "en": "AI Relay Cards",
+    "zh": "AI 接力卡"
+  },
+  "description": {
+    "en": "A DSH format-1 index for the AI Relay Cards plugin.",
+    "zh": "AI 接力卡的 DSH format-1 插件索引。"
+  },
+  "metadata": {
+    "categories": {
+      "memory": {
+        "title": {
+          "en": "Memory",
+          "zh": "记忆"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-ai-relay-cards",
+      "title": {
+        "en": "AI Relay Cards",
+        "zh": "AI 接力卡"
+      },
+      "description": {
+        "en": "User-confirmed cards keep durable preferences and project context across DeepSeek Harness chats.",
+        "zh": "用你确认过的卡片，把偏好和项目背景带到下一次 DeepSeek Harness 对话。"
+      },
+      "icon": "icon.svg",
+      "author": "Peijun Chen",
+      "homepage": "https://github.com/csong8904-spec/dsh-ai-relay-cards#readme",
+      "repository": {
+        "url": "https://github.com/csong8904-spec/dsh-ai-relay-cards"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [
+          "ai-memory",
+          "context",
+          "handoff",
+          "deepseek-harness"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797311287,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/csong8904-spec/dsh-ai-relay-cards",
+            "commit": "0f50d93256bd929dbf528ec89aef4ac317a1b907"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}

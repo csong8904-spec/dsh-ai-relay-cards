@@ -23,7 +23,20 @@
 
 本地开发时也可以用 `plugin_manager` 的 `install_bundle` 指向该文件夹。
 
-> 这一个仓库当前是“从 GitHub 手动安装”的方式；npm 包和社区插件索引尚未发布。
+### 通过 DSH Discover 安装（自托管索引）
+
+本仓库还发布一个 DSH format-1 索引，不依赖 npm 或社区审核。需要 DSH 的“自定义插件索引”功能：
+
+1. 在 DSH 打开 **Plugins → Experimental plugins → Custom plugin indexes**（自定义插件索引）。
+2. 进入 **Discover → Add index source**，添加：
+
+   ```text
+   https://csong8904-spec.github.io/dsh-ai-relay-cards/index.json
+   ```
+
+3. 搜索 **AI 接力卡** 或 `dsh-ai-relay-cards`，确认来源后点 Install。
+
+这个索引是**作者自托管**的，不是 DeepSeek 官方目录；安装来源是上面列出的公开 GitHub 仓库和固定提交。npm 包与 `awesome-dsh-plugin` 社区目录尚未发布。
 
 ## 快速上手
 
