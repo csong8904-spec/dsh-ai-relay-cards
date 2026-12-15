@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AI relay cards",
+    "description": "Keep durable preferences, project context, decisions, and pitfalls as local cards. Within the length budget, each chat receives only cards you have approved that apply to its project. The AI may submit a pending draft, but it cannot approve, edit, or delete cards; a draft has no effect until you confirm it. Open Settings → AI relay cards to create cards, or say “Remember: …” in a chat to create a pending card. Automatic recall is on by default and can be turned off on the page; no cards means no added chat content. Cards are stored locally; enabled cards are sent to the current model provider with a chat when used."
+  }
+}

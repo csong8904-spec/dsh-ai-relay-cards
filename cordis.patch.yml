@@ -1,0 +1,6 @@
+- insert:
+    - id: ai-relay-cards
+      name: 'dsh-ai-relay-cards'
+      config:
+        autoRecall: true
+        maxAutoChars: 3000

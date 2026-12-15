@@ -1,0 +1,59 @@
+{
+  "name": "dsh-ai-relay-cards",
+  "version": "1.0.0",
+  "private": false,
+  "license": "MIT",
+  "author": "Peijun Chen",
+  "type": "module",
+  "description": "A transparent, local-first handoff memory for DeepSeek Harness: reuse confirmed preferences and project context across conversations.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "ai-memory",
+    "context",
+    "productivity",
+    "local-first"
+  ],
+  "homepage": "https://github.com/csong8904-spec/dsh-ai-relay-cards#readme",
+  "bugs": {
+    "url": "https://github.com/csong8904-spec/dsh-ai-relay-cards/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/csong8904-spec/dsh-ai-relay-cards.git"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "SECURITY.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general"
+      ]
+    }
+  }
+}
